@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="204" viewBox="0 0 412 204" role="img" aria-label="KaarWala — Fair market used-car valuation engine for Pakistan.">
+  <style><![CDATA[
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="411" height="203" rx="12" fill="#11161D" stroke="#21262D" />
+  <rect x="24" y="24" width="22" height="2" rx="1" fill="#34D399" />
+  <text x="24" y="45" class="mono" font-size="11.5" fill="#6E7681">01</text>
+
+  
+    <g transform="translate(332, 22)">
+      <line x1="0" y1="42" x2="54" y2="42" stroke="#30363D" stroke-width="1" />
+      <line x1="0" y1="42" x2="0" y2="4" stroke="#30363D" stroke-width="1" />
+      <path d="M 3 36 C 14 34, 22 25, 32 18 S 45 11, 52 7" fill="none" stroke="#F0F6FC" stroke-width="1.3" stroke-linecap="round" />
+      <line x1="36" y1="16" x2="36" y2="42" stroke="#34D399" stroke-width="1" stroke-dasharray="2 2.5" opacity="0.8" />
+      <circle cx="36" cy="15.5" r="3" fill="#11161D" stroke="#34D399" stroke-width="1.5" />
+    </g>
+
+  <text x="24" y="75" class="sans" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#F0F6FC">KaarWala</text>
+  <text x="24" y="100" class="sans" font-size="13.5" fill="#8B949E">Fair market used-car valuation engine</text>
+  <text x="24" y="119" class="sans" font-size="13.5" fill="#8B949E">for Pakistan.</text>
+
+  <line x1="24" y1="138" x2="388" y2="138" stroke="#21262D" stroke-width="1" />
+
+  <text x="24" y="159" class="mono" font-size="11" fill="#F0F6FC">95.26% Val R²  |  8.55% OLX MAPE  |  10,589 ads</text>
+  <text x="24" y="180" class="mono" font-size="10.5" fill="#6E7681">Python, Scikit-Learn, FastAPI, Streamlit</text>
+</svg>

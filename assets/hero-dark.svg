@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="316" viewBox="0 0 840 316" role="img" aria-label="Muhammad Wasay — Full stack systems, machine learning models, and 3D worlds built in Godot">
+  <defs>
+    <pattern id="dotGrid-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1B212A" />
+    </pattern>
+  </defs>
+  <style><![CDATA[
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    @keyframes floatBase {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes floatMid {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes floatTop {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5.5px); }
+    }
+    @keyframes pulseBeacon {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    .float-base { animation: floatBase 7s ease-in-out infinite; }
+    .float-mid { animation: floatMid 6s ease-in-out infinite 0.5s; }
+    .float-top { animation: floatTop 5.5s ease-in-out infinite 0.2s; }
+    .beacon-pulse { animation: pulseBeacon 3.2s ease-in-out infinite; }
+    
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+  }
+}
+  ]]></style>
+
+  <rect x="0.5" y="0.5" width="839" height="315" rx="12" fill="#11161D" stroke="#21262D" />
+  <rect x="1" y="1" width="838" height="314" rx="11" fill="url(#dotGrid-dark)" opacity="0.65" />
+  <line x1="8" y1="12" x2="16" y2="12" stroke="#30363D" stroke-width="1" /><line x1="12" y1="8" x2="12" y2="16" stroke="#30363D" stroke-width="1" />
+  <line x1="824" y1="12" x2="832" y2="12" stroke="#30363D" stroke-width="1" /><line x1="828" y1="8" x2="828" y2="16" stroke="#30363D" stroke-width="1" />
+  <line x1="8" y1="304" x2="16" y2="304" stroke="#30363D" stroke-width="1" /><line x1="12" y1="300" x2="12" y2="308" stroke="#30363D" stroke-width="1" />
+  <line x1="824" y1="304" x2="832" y2="304" stroke="#30363D" stroke-width="1" /><line x1="828" y1="300" x2="828" y2="308" stroke="#30363D" stroke-width="1" />
+
+  <!-- Subtle vertical rule separating editorial text and isometric plate -->
+  <line x1="506" y1="28" x2="506" y2="288" stroke="#21262D" stroke-width="1" />
+
+  <!-- Top metadata -->
+  <text x="44" y="47" class="mono" font-size="12" fill="#6E7681">Karachi, Pakistan</text>
+  <line x1="176" y1="36" x2="176" y2="49" stroke="#30363D" stroke-width="1" />
+  <text x="188" y="47" class="mono" font-size="12" fill="#6E7681">NEDUET CSIT</text>
+
+  <!-- Display Name -->
+  <text x="44" y="102" class="sans" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#F0F6FC">Muhammad Wasay</text>
+  <rect x="44" y="119" width="40" height="2.5" rx="1.25" fill="#34D399" />
+
+  <!-- Declarative 2-line intro -->
+  <text x="44" y="153" class="sans" font-size="15" fill="#8B949E">Full stack systems, machine learning models,</text>
+  <text x="44" y="175" class="sans" font-size="15" fill="#8B949E">and 3D worlds built in Godot.</text>
+
+  <!-- Discipline Index -->
+  <g transform="translate(44, 206)">
+    <rect x="0" y="-1" width="2" height="14" rx="1" fill="#34D399" />
+    <text x="10" y="10" class="mono" font-size="11.5" fill="#34D399">01</text>
+    <text x="36" y="10" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Full stack</text>
+    <text x="148" y="10" class="mono" font-size="11" fill="#6E7681">TypeScript, React, FastAPI, Node.js</text>
+  </g>
+  <line x1="44" y1="227" x2="474" y2="227" stroke="#21262D" stroke-width="1" />
+
+  <g transform="translate(44, 236)">
+    <rect x="0" y="-1" width="2" height="14" rx="1" fill="#30363D" />
+    <text x="10" y="10" class="mono" font-size="11.5" fill="#6E7681">02</text>
+    <text x="36" y="10" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Machine learning</text>
+    <text x="148" y="10" class="mono" font-size="11" fill="#6E7681">Python, Scikit-Learn, Valuation &amp; Telemetry</text>
+  </g>
+  <line x1="44" y1="257" x2="474" y2="257" stroke="#21262D" stroke-width="1" />
+
+  <g transform="translate(44, 266)">
+    <rect x="0" y="-1" width="2" height="14" rx="1" fill="#30363D" />
+    <text x="10" y="10" class="mono" font-size="11.5" fill="#6E7681">03</text>
+    <text x="36" y="10" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Indie games</text>
+    <text x="148" y="10" class="mono" font-size="11" fill="#6E7681">Godot 4, GDScript, Jolt 3D, GDShader</text>
+  </g>
+
+  
+  <g id="isometric-monolith">
+    <line x1="589.88" y1="206" x2="589.88" y2="124.6" stroke="#30363D" stroke-width="0.9" stroke-dasharray="2.5 3.5" opacity="0.34" />
+    <line x1="746.12" y1="206" x2="746.12" y2="124.6" stroke="#30363D" stroke-width="0.9" stroke-dasharray="2.5 3.5" opacity="0.34" />
+    <line x1="668" y1="251.1" x2="668" y2="219.2" stroke="#30363D" stroke-width="0.9" stroke-dasharray="2.5 3.5" opacity="0.28" />
+
+    <g class="float-base">
+      <polygon points="553.68,206 668,272 668,278.16 553.68,212.16" fill="#0D1117" stroke="#30363D" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="782.32,206 668,272 668,278.16 782.32,212.16" fill="#161C24" stroke="#30363D" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="668,140 782.32,206 668,272 553.68,206" fill="#11161D" stroke="#30363D" stroke-width="1.25" stroke-linejoin="round" />
+      <line x1="687.05" y1="151" x2="572.74" y2="217" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="648.95" y1="151" x2="763.26" y2="217" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="706.11" y1="162" x2="591.79" y2="228" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="629.89" y1="162" x2="744.21" y2="228" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="725.16" y1="173" x2="610.84" y2="239" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="610.84" y1="173" x2="725.16" y2="239" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="744.21" y1="184" x2="629.89" y2="250" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="591.79" y1="184" x2="706.11" y2="250" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="763.26" y1="195" x2="648.95" y2="261" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <line x1="572.74" y1="195" x2="687.05" y2="261" stroke="#30363D" stroke-width="0.9" opacity="0.55" />
+      <polyline points="553.68,206 668,272 782.32,206" fill="none" stroke="#F0F6FC" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" />
+    </g>
+
+    <g class="float-mid">
+      <polygon points="589.88,169.7 668,214.8 668,219.2 589.88,174.1" fill="#0D1117" stroke="#30363D" stroke-width="1.1" stroke-linejoin="round" />
+      <polygon points="746.12,169.7 668,214.8 668,219.2 746.12,174.1" fill="#161C24" stroke="#30363D" stroke-width="1.1" stroke-linejoin="round" />
+      <polygon points="668,124.6 746.12,169.7 668,214.8 589.88,169.7" fill="#11161D" stroke="#30363D" stroke-width="1.15" stroke-linejoin="round" />
+      
+        <polygon points="650.47,150.12 664.19,158.04 664.19,140.88 650.47,132.96" fill="#0D1117" stroke="#30363D" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="677.91,150.12 664.19,158.04 664.19,140.88 677.91,132.96" fill="#11161D" stroke="#30363D" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="664.19,125.04 677.91,132.96 664.19,140.88 650.47,132.96" fill="#161C24" stroke="#30363D" stroke-width="1.1" stroke-linejoin="round" />
+        <polygon points="684.77,167.72 698.48,175.64 698.48,148.14 684.77,140.22" fill="#0D1117" stroke="#30363D" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="712.2,167.72 698.48,175.64 698.48,148.14 712.2,140.22" fill="#11161D" stroke="#30363D" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="698.48,132.3 712.2,140.22 698.48,148.14 684.77,140.22" fill="#161C24" stroke="#30363D" stroke-width="1.1" stroke-linejoin="round" />
+        <polygon points="624.18,168.6 637.9,176.52 637.9,154.08 624.18,146.16" fill="#0D1117" stroke="#30363D" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="651.61,168.6 637.9,176.52 637.9,154.08 651.61,146.16" fill="#11161D" stroke="#30363D" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="637.9,138.24 651.61,146.16 637.9,154.08 624.18,146.16" fill="#161C24" stroke="#30363D" stroke-width="1.1" stroke-linejoin="round" />
+        <polygon points="656.76,186.09 670.48,194.01 670.48,159.25 656.76,151.33" fill="#11161D" stroke="#34D399" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="684.19,186.09 670.48,194.01 670.48,159.25 684.19,151.33" fill="#161C24" stroke="#34D399" stroke-width="1" stroke-linejoin="round" />
+        <polygon points="670.48,143.41 684.19,151.33 670.48,159.25 656.76,151.33" fill="#0F2E24" stroke="#34D399" stroke-width="1.1" stroke-linejoin="round" />
+    </g>
+
+    <g class="float-top">
+      <!-- Cube back dashed edges -->
+      <line x1="668" y1="98.2" x2="713.73" y2="124.6" stroke="#6E7681" stroke-width="1" stroke-dasharray="3 3" opacity="0.45" />
+      <line x1="668" y1="98.2" x2="622.27" y2="124.6" stroke="#6E7681" stroke-width="1" stroke-dasharray="3 3" opacity="0.45" />
+      <line x1="668" y1="98.2" x2="668" y2="49.8" stroke="#6E7681" stroke-width="1" stroke-dasharray="3 3" opacity="0.45" />
+
+      <!-- Subtle translucent inner cube tint -->
+      <polygon points="668,49.8 713.73,76.2 668,102.6 622.27,76.2" fill="#161C24" opacity="0.32" />
+
+      <!-- Floating emerald octahedron core -->
+      <g class="beacon-pulse">
+        <polygon points="668,89.27 651.23,100.4 668,110.08" fill="#0F2E24" stroke="#34D399" stroke-width="1.1" stroke-linejoin="round" opacity="0.88" />
+        <polygon points="668,89.27 668,110.08 684.77,100.4" fill="#34D399" stroke="#34D399" stroke-width="1.1" stroke-linejoin="round" opacity="0.32" />
+        <polygon points="668,111.53 651.23,100.4 668,110.08" fill="#065F46" stroke="#34D399" stroke-width="1" stroke-linejoin="round" opacity="0.42" />
+        <polygon points="668,111.53 668,110.08 684.77,100.4" fill="#0F2E24" stroke="#34D399" stroke-width="1" stroke-linejoin="round" opacity="0.65" />
+        <polygon points="668,89.27 668,90.72 684.77,100.4 668,110.08 651.23,100.4" fill="none" stroke="#34D399" stroke-width="0.9" stroke-linejoin="round" opacity="0.7" />
+        <line x1="668" y1="89.27" x2="668" y2="111.53" stroke="#34D399" stroke-width="0.9" opacity="0.6" />
+      </g>
+
+      <!-- Cube outer crisp wireframe -->
+      <polygon points="668,49.8 713.73,76.2 668,102.6 622.27,76.2" fill="none" stroke="#F0F6FC" stroke-width="1.25" stroke-linejoin="round" />
+      <polyline points="622.27,124.6 668,151 713.73,124.6" fill="none" stroke="#F0F6FC" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="622.27" y1="124.6" x2="622.27" y2="76.2" stroke="#F0F6FC" stroke-width="1.25" stroke-linecap="round" />
+      <line x1="668" y1="151" x2="668" y2="102.6" stroke="#F0F6FC" stroke-width="1.25" stroke-linecap="round" />
+      <line x1="713.73" y1="124.6" x2="713.73" y2="76.2" stroke="#F0F6FC" stroke-width="1.25" stroke-linecap="round" />
+
+      <!-- Single emerald focal ridge -->
+      <line x1="668" y1="102.6" x2="668" y2="151" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" />
+      <circle cx="668" cy="102.6" r="2.6" fill="#34D399" />
+    </g>
+  </g>
+
+  <!-- Quiet coordinate footer -->
+  <text x="808" y="297" class="mono" font-size="10.5" fill="#6E7681" text-anchor="end">24.86 N / 67.00 E</text>
+</svg>
